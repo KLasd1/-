@@ -4,7 +4,7 @@ import vk_api
 from vk_api.bot_longpoll import VkBotLongPoll, VkBotEventType
 from vk_api.keyboard import VkKeyboard, VkKeyboardColor
 from vk_api.utils import get_random_id
-from вк_секрет import VK_TOKEN, GROUP_ID
+from PERSONAL_DATA import VK_TOKEN, GROUP_ID
 
 vk_session = vk_api.VkApi(token=VK_TOKEN)
 vk = vk_session.get_api()
